@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/Akshit-sketch/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Akshit-sketch/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Akshit-sketch/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [0994-rotting-oranges](https://github.com/Akshit-sketch/leetcode/tree/master/0994-rotting-oranges) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Akshit-sketch/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Akshit-sketch/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Akshit-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Akshit-sketch/leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 ## Simulation
 |  |
@@ -385,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Akshit-sketch/leetcode/tree/master/0100-same-tree) |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Akshit-sketch/leetcode/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akshit-sketch/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
