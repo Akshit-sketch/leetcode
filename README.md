@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/Akshit-sketch/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Akshit-sketch/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/Akshit-sketch/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Akshit-sketch/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Akshit-sketch/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Akshit-sketch/leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/Akshit-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 ## Simulation
 |  |
 | ------- |
@@ -375,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Akshit-sketch/leetcode/tree/master/0100-same-tree) |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akshit-sketch/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -382,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Akshit-sketch/leetcode/tree/master/0100-same-tree) |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akshit-sketch/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -391,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Akshit-sketch/leetcode/tree/master/1020-number-of-enclaves) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akshit-sketch/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
