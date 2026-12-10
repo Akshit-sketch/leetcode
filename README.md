@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Akshit-sketch/leetcode/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/Akshit-sketch/leetcode/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/Akshit-sketch/leetcode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/Akshit-sketch/leetcode/tree/master/0079-word-search) |
 | [0205-isomorphic-strings](https://github.com/Akshit-sketch/leetcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Akshit-sketch/leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/Akshit-sketch/leetcode/tree/master/0290-word-pattern) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/Akshit-sketch/leetcode/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Akshit-sketch/leetcode/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/Akshit-sketch/leetcode/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/Akshit-sketch/leetcode/tree/master/0079-word-search) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Akshit-sketch/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Akshit-sketch/leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0130-surrounded-regions](https://github.com/Akshit-sketch/leetcode/tree/master/0130-surrounded-regions) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Akshit-sketch/leetcode/tree/master/0054-spiral-matrix) |
+| [0079-word-search](https://github.com/Akshit-sketch/leetcode/tree/master/0079-word-search) |
 | [0130-surrounded-regions](https://github.com/Akshit-sketch/leetcode/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/Akshit-sketch/leetcode/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Akshit-sketch/leetcode/tree/master/0733-flood-fill) |
@@ -386,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Akshit-sketch/leetcode/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/Akshit-sketch/leetcode/tree/master/0100-same-tree) |
 | [0130-surrounded-regions](https://github.com/Akshit-sketch/leetcode/tree/master/0130-surrounded-regions) |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
@@ -419,4 +423,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/Akshit-sketch/leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Akshit-sketch/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Akshit-sketch/leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
