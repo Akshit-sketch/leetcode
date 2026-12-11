@@ -1,39 +1,39 @@
 class Solution {
     public int orangesRotting(int[][] grid) {
-        Queue<int[]> q = new LinkedList<>();
-        int n = grid.length;
-        int m = grid[0].length;
         int fresh = 0;
-        for(int i = 0 ; i < n ; i++){
-            for(int j = 0 ; j < m ; j++){
-                if(grid[i][j] == 2){
+        int m = grid.length;
+        int n = grid[0].length;
+        Queue<int[]> q = new LinkedList<>();
+        for(int i = 0 ; i < grid.length ; i++){
+            for(int j = 0 ; j < grid[0].length; j++){
+                if(grid[i][j] == 1)fresh++;
+                else if(grid[i][j] == 2){
                     q.add(new int[]{i,j});
                 }
-                else if(grid[i][j] == 1)fresh++;
             }
         }
-        if(fresh == 0)return 0;
-        int min = 0;
-        int[] delrow = {1,-1,0,0};
-        int[] delcolumn = {0,0,1,-1};
-        while(!q.isEmpty() && fresh > 0){
+        int[] nr = {0,0,1,-1};
+        int[] nc = {1,-1,0,0};
+        int time = 0;
+        while(!q.isEmpty()){
             int size = q.size();
+            boolean flag = false;
             for(int i = 0 ; i < size ; i++){
-                int[] cell = q.poll();
-                int r = cell[0];
-                int c = cell[1];
+                int[] rotten = q.poll();
+                int a = rotten[0];
+                int b = rotten[1];
                 for(int j = 0 ; j < 4 ; j++){
-                    int row = r + delrow[j];
-                    int col = c + delcolumn[j];
-                    if(row >= 0 && row < n && col >= 0 && col < m && grid[row][col] == 1){
-                        grid[row][col] = 2;
-                        q.add(new int[]{row,col});
-                        fresh--;
-                    }
+                    int newrow = nr[j] + a;
+                    int newcol = nc[j] + b;
+                    if(newrow < 0 || newrow >= m || newcol < 0 || newcol >= n || grid[newrow][newcol] != 1)continue;
+                    q.add(new int[]{newrow,newcol});
+                    grid[newrow][newcol] = 2;
+                    flag = true;
+                    fresh--;
                 }
             }
-            min++;
+            if(flag)time++;
         }
-        return fresh == 0 ? min : -1;
+        return fresh == 0 ? time : -1;
     }
 }
