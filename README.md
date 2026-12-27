@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Akshit-sketch/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Akshit-sketch/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/Akshit-sketch/leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [3100-water-bottles-ii](https://github.com/Akshit-sketch/leetcode/tree/master/3100-water-bottles-ii) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Akshit-sketch/leetcode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3360-stone-removal-game](https://github.com/Akshit-sketch/leetcode/tree/master/3360-stone-removal-game) |
 | [3536-maximum-product-of-two-digits](https://github.com/Akshit-sketch/leetcode/tree/master/3536-maximum-product-of-two-digits) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Akshit-sketch/leetcode/tree/master/0054-spiral-matrix) |
 | [0067-add-binary](https://github.com/Akshit-sketch/leetcode/tree/master/0067-add-binary) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Akshit-sketch/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3100-water-bottles-ii](https://github.com/Akshit-sketch/leetcode/tree/master/3100-water-bottles-ii) |
 | [3360-stone-removal-game](https://github.com/Akshit-sketch/leetcode/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/Akshit-sketch/leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Linked List
